@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <div id="app">
+      <main>
+        <h1>Juego de las Siete y Media</h1>
+
+        <div id="zona-carta">
+          <img
+            id="imagen-carta"
+            src="https://raw.githubusercontent.com/Lemoncode/fotos-ejemplos/main/cartas/back.jpg"
+            alt="Carta actual"
+          />
+        </div>
+
+        <div id="puntuacion-container">
+          <strong>Puntuación:</strong> <span id="puntuacion">0</span>
+        </div>
+
+        <div id="mensaje" class="mensaje"></div>
+
+        <div class="botones">
+          <button id="pedir-carta">Pedir carta</button>
+          <button id="plantarse">Me planto</button>
+          <button id="nueva-partida" style="display: none">
+            Nueva partida
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

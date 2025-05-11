@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f9fc;
+  text-align: center;
+  padding: 2rem;
+  color: #333;
+}
+
+main {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+}
+
+#zona-carta img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+#puntuacion-container {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.mensaje {
+  margin: 1rem 0;
+  font-weight: bold;
+  color: #0077cc;
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #0077cc;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #005fa3;
+}
