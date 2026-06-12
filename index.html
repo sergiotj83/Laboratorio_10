@@ -8,33 +8,16 @@
     <title>Vite + TS</title>
   </head>
   <body>
-    <div id="app">
-      <main>
-        <h1>Juego de las Siete y Media</h1>
+    <h1>Personajes de Mortadelo y Filemón</h1>
 
-        <div id="zona-carta">
-          <img
-            id="imagen-carta"
-            src="https://raw.githubusercontent.com/Lemoncode/fotos-ejemplos/main/cartas/back.jpg"
-            alt="Carta actual"
-          />
-        </div>
+    <form id="form-filtro">
+      <input type="text" id="input-nombre" placeholder="Buscar personaje..." />
+      <button type="submit" id="boton-filtrar">Filtrar</button>
+    </form>
 
-        <div id="puntuacion-container">
-          <strong>Puntuación:</strong> <span id="puntuacion">0</span>
-        </div>
+    <p id="mensaje-filtro"></p>
 
-        <div id="mensaje" class="mensaje"></div>
-
-        <div class="botones">
-          <button id="pedir-carta">Pedir carta</button>
-          <button id="plantarse">Me planto</button>
-          <button id="nueva-partida" style="display: none">
-            Nueva partida
-          </button>
-        </div>
-      </main>
-    </div>
+    <div id="contenedor-personajes"></div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>
